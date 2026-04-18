@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Atelier Fiorella — Costurería de alta costura en Huánuco, Perú. Confección personalizada, bordados y restauración de prendas con más de 20 años de experiencia." />
+  <meta name="keywords" content="costureria Huanuco, alta costura Huanuco, confeccion personalizada, bordados Huanuco, modista Huanuco" />
+  <meta name="author" content="Atelier Fiorella" />
+  <meta property="og:title" content="Atelier Fiorella — Alta Costura en Huánuco" />
+  <meta property="og:description" content="Confección personalizada, bordados artesanales y restauración de prendas. Tu historia hecha tela." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200" />
+  <meta property="og:type" content="website" />
+  <title>Atelier Fiorella — Alta Costura · Huánuco</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════ CURSOR PERSONALIZADO -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ═══════════════════════════════════ LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <svg class="loader__needle" viewBox="0 0 40 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="20" cy="10" rx="4" ry="10" fill="#C9A96E"/>
+        <line x1="20" y1="20" x2="20" y2="80" stroke="#C9A96E" stroke-width="1.5"/>
+        <circle cx="20" cy="12" r="2" fill="#1A1209"/>
+      </svg>
+      <p class="loader__text">Atelier Fiorella</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════ NAVBAR -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">
+      <a href="#inicio">
+        <span class="nav__logo-af">AF</span>
+        <span class="nav__logo-text">Atelier Fiorella</span>
+      </a>
+    </div>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#inicio" class="nav__link">Inicio</a></li>
+      <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+      <li><a href="#servicios" class="nav__link">Servicios</a></li>
+      <li><a href="#galeria" class="nav__link">Galería</a></li>
+      <li><a href="#proceso" class="nav__link">Proceso</a></li>
+      <li><a href="#contacto" class="nav__link nav__link--cta">Agendar Cita</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════════════════════════ HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80&fit=crop" alt="Atelier de costura de lujo" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__content">
+      <span class="hero__eyebrow reveal">Huánuco · Perú · Desde 2003</span>
+      <h1 class="hero__title reveal">
+        Tu historia<br />
+        <em>hecha tela</em>
+      </h1>
+      <p class="hero__subtitle reveal">
+        Alta costura artesanal. Cada puntada, una promesa<br />de perfección y elegancia atemporal.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="#servicios" class="btn btn--gold">Descubrir servicios</a>
+        <a href="#galeria" class="btn btn--outline">Ver galería</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>Desplazar</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+
+    <!-- Estadísticas flotantes -->
+    <div class="hero__stats">
+      <div class="hero__stat reveal">
+        <span class="hero__stat-num">+20</span>
+        <span class="hero__stat-label">Años de<br/>experiencia</span>
+      </div>
+      <div class="hero__stat reveal">
+        <span class="hero__stat-num">+800</span>
+        <span class="hero__stat-label">Prendas<br/>creadas</span>
+      </div>
+      <div class="hero__stat reveal">
+        <span class="hero__stat-num">100%</span>
+        <span class="hero__stat-label">Hecho a<br/>medida</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ BANDA MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Alta Costura</span><span class="marquee__sep">✦</span>
+      <span>Confección a Medida</span><span class="marquee__sep">✦</span>
+      <span>Bordados Artesanales</span><span class="marquee__sep">✦</span>
+      <span>Restauración</span><span class="marquee__sep">✦</span>
+      <span>Diseño Exclusivo</span><span class="marquee__sep">✦</span>
+      <span>Huánuco · Perú</span><span class="marquee__sep">✦</span>
+      <span>Alta Costura</span><span class="marquee__sep">✦</span>
+      <span>Confección a Medida</span><span class="marquee__sep">✦</span>
+      <span>Bordados Artesanales</span><span class="marquee__sep">✦</span>
+      <span>Restauración</span><span class="marquee__sep">✦</span>
+      <span>Diseño Exclusivo</span><span class="marquee__sep">✦</span>
+      <span>Huánuco · Perú</span><span class="marquee__sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════ NOSOTROS -->
+  <section class="about" id="nosotros">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__images">
+          <div class="about__img-main reveal-left">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=700&q=80&fit=crop" alt="Costurera trabajando en alta costura" />
+          </div>
+          <div class="about__img-accent reveal-right">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=400&q=80&fit=crop" alt="Detalle de bordado artesanal" />
+            <div class="about__badge">
+              <span class="about__badge-num">20+</span>
+              <span class="about__badge-text">Años de<br/>arte textil</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__text">
+          <span class="section-eyebrow reveal">Nuestra historia</span>
+          <h2 class="section-title reveal">El arte de vestir<br /><em>con intención</em></h2>
+          <p class="about__para reveal">
+            Atelier Fiorella nació en el corazón de Huánuco en el año 2003, de la mano de Fiorella Quispe Rojas, una apasionada de la moda y el arte textil que soñaba con traer la alta costura a su tierra.
+          </p>
+          <p class="about__para reveal">
+            Cada prenda que sale de nuestro taller lleva consigo horas de dedicación, materiales seleccionados y el cariño de manos que entienden que la ropa no solo cubre el cuerpo: <strong>cuenta quién eres</strong>.
+          </p>
+          <div class="about__values reveal">
+            <div class="about__value">
+              <span class="about__value-icon">✦</span>
+              <div>
+                <strong>Precisión</strong>
+                <p>Medidas exactas, cortes perfectos</p>
+              </div>
+            </div>
+            <div class="about__value">
+              <span class="about__value-icon">✦</span>
+              <div>
+                <strong>Autenticidad</strong>
+                <p>Cada pieza, única e irrepetible</p>
+              </div>
+            </div>
+            <div class="about__value">
+              <span class="about__value-icon">✦</span>
+              <div>
+                <strong>Pasión</strong>
+                <p>El amor al oficio en cada puntada</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contacto" class="btn btn--gold reveal">Conoce a Fiorella</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ SERVICIOS -->
+  <section class="services" id="servicios">
+    <div class="services__bg-text" aria-hidden="true">ATELIER</div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow reveal">Lo que ofrecemos</span>
+        <h2 class="section-title reveal">Nuestros <em>servicios</em></h2>
+        <p class="section-desc reveal">Cada servicio es ejecutado con los más altos estándares de calidad y atención personalizada.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <article class="service-card reveal" style="--delay:0s">
+          <div class="service-card__img">
+            <img src="https://images.unsplash.com/photo-1551803091-e20673f15770?w=600&q=80&fit=crop" alt="Confección a medida" />
+            <div class="service-card__num">01</div>
+          </div>
+          <div class="service-card__body">
+            <h3>Confección a Medida</h3>
+            <p>Desde trajes de gala hasta ropa casual. Tomamos tus medidas, escuchamos tu visión y la materializamos en tela.</p>
+            <ul>
+              <li>Vestidos de noche y boda</li>
+              <li>Trajes formales y casuales</li>
+              <li>Uniformes y ropa de trabajo</li>
+              <li>Ropa infantil especial</li>
+            </ul>
+            <a href="#contacto" class="service-card__link">Solicitar cotización →</a>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="--delay:0.15s">
+          <div class="service-card__img">
+            <img src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=600&q=80&fit=crop" alt="Bordados artesanales" />
+            <div class="service-card__num">02</div>
+          </div>
+          <div class="service-card__body">
+            <h3>Bordados Artesanales</h3>
+            <p>Técnicas tradicionales peruanas fusionadas con diseño contemporáneo. Cada bordado es una obra de arte.</p>
+            <ul>
+              <li>Bordado a mano en hilo de oro</li>
+              <li>Bordado en máquina computarizada</li>
+              <li>Monogramas y logotipos</li>
+              <li>Motivos andinos y tradicionales</li>
+            </ul>
+            <a href="#contacto" class="service-card__link">Solicitar cotización →</a>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="--delay:0.3s">
+          <div class="service-card__img">
+            <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=600&q=80&fit=crop" alt="Alteraciones y restauración" />
+            <div class="service-card__num">03</div>
+          </div>
+          <div class="service-card__body">
+            <h3>Alteraciones y Restauración</h3>
+            <p>Damos nueva vida a prendas especiales. Restauramos el vestido de bodas de tu madre o ajustamos esa chaqueta perfecta.</p>
+            <ul>
+              <li>Ajuste y entalle de prendas</li>
+              <li>Restauración de prendas vintage</li>
+              <li>Reparaciones delicadas</li>
+              <li>Modernización de diseños</li>
+            </ul>
+            <a href="#contacto" class="service-card__link">Solicitar cotización →</a>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="--delay:0.45s">
+          <div class="service-card__img">
+            <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&q=80&fit=crop" alt="Diseño de moda exclusivo" />
+            <div class="service-card__num">04</div>
+          </div>
+          <div class="service-card__body">
+            <h3>Diseño de Moda Exclusivo</h3>
+            <p>Trabajamos contigo desde el boceto hasta la prenda terminada. Tu firma personal convertida en moda.</p>
+            <ul>
+              <li>Consultoría de estilo personal</li>
+              <li>Colecciones cápsula exclusivas</li>
+              <li>Diseño para eventos especiales</li>
+              <li>Asesoría en materiales y telas</li>
+            </ul>
+            <a href="#contacto" class="service-card__link">Solicitar cotización →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ GALERÍA -->
+  <section class="gallery" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow reveal">Nuestro trabajo</span>
+        <h2 class="section-title reveal">Galería <em>de creaciones</em></h2>
+      </div>
+    </div>
+
+    <div class="gallery__masonry">
+      <div class="gallery__item gallery__item--tall reveal" style="--delay:0s">
+        <img src="https://images.unsplash.com/photo-1566206091558-7f218b696731?w=600&q=80&fit=crop" alt="Vestido de noche" />
+        <div class="gallery__item-overlay">
+          <span>Vestido de Gala</span>
+        </div>
+      </div>
+      <div class="gallery__item reveal" style="--delay:0.1s">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=80&fit=crop" alt="Alta costura" />
+        <div class="gallery__item-overlay"><span>Alta Costura</span></div>
+      </div>
+      <div class="gallery__item reveal" style="--delay:0.2s">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80&fit=crop" alt="Colección especial" />
+        <div class="gallery__item-overlay"><span>Colección 2024</span></div>
+      </div>
+      <div class="gallery__item gallery__item--wide reveal" style="--delay:0.3s">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80&fit=crop" alt="Diseño exclusivo" />
+        <div class="gallery__item-overlay"><span>Diseño Exclusivo</span></div>
+      </div>
+      <div class="gallery__item reveal" style="--delay:0.4s">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80&fit=crop" alt="Bordado artesanal" />
+        <div class="gallery__item-overlay"><span>Bordado Artesanal</span></div>
+      </div>
+      <div class="gallery__item gallery__item--tall reveal" style="--delay:0.5s">
+        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80&fit=crop" alt="Traje de novia" />
+        <div class="gallery__item-overlay"><span>Traje de Novia</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ PROCESO -->
+  <section class="process" id="proceso">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow reveal">Cómo trabajamos</span>
+        <h2 class="section-title reveal">Nuestro <em>proceso</em></h2>
+        <p class="section-desc reveal">Cuatro pasos para transformar tu visión en una prenda que te enamore.</p>
+      </div>
+
+      <div class="process__steps">
+
+        <div class="process__step reveal" style="--delay:0s">
+          <div class="process__step-num">01</div>
+          <div class="process__step-icon">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=300&q=80&fit=crop" alt="Consulta inicial" />
+          </div>
+          <h3>Consulta inicial</h3>
+          <p>Nos reunimos para escucharte. Conversamos sobre tu visión, ocasión, preferencias de tela y presupuesto.</p>
+        </div>
+
+        <div class="process__connector" aria-hidden="true">— ✦ —</div>
+
+        <div class="process__step reveal" style="--delay:0.2s">
+          <div class="process__step-num">02</div>
+          <div class="process__step-icon">
+            <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=300&q=80&fit=crop" alt="Toma de medidas" />
+          </div>
+          <h3>Toma de medidas</h3>
+          <p>Realizamos mediciones precisas de tu cuerpo para garantizar un ajuste perfecto e incomparable.</p>
+        </div>
+
+        <div class="process__connector" aria-hidden="true">— ✦ —</div>
+
+        <div class="process__step reveal" style="--delay:0.4s">
+          <div class="process__step-num">03</div>
+          <div class="process__step-icon">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&q=80&fit=crop" alt="Confección" />
+          </div>
+          <h3>Confección y pruebas</h3>
+          <p>Cortamos, cosemos y realizamos pruebas intermedias para asegurarnos de que cada detalle sea perfecto.</p>
+        </div>
+
+        <div class="process__connector" aria-hidden="true">— ✦ —</div>
+
+        <div class="process__step reveal" style="--delay:0.6s">
+          <div class="process__step-num">04</div>
+          <div class="process__step-icon">
+            <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=300&q=80&fit=crop" alt="Entrega" />
+          </div>
+          <h3>Entrega y satisfacción</h3>
+          <p>Entregamos tu prenda terminada con acabados impecables, lista para brillar en cualquier ocasión.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ TESTIMONIOS -->
+  <section class="testimonials">
+    <div class="container">
+      <span class="section-eyebrow reveal" style="text-align:center;display:block;">Lo que dicen</span>
+      <h2 class="section-title reveal" style="text-align:center;">Clientes que <em>confían en nosotros</em></h2>
+
+      <div class="testimonials__track" id="testimonialsTrack">
+        <blockquote class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p>"Fiorella confeccionó mi vestido de bodas y superó todas mis expectativas. Cada detalle fue perfecto, desde la tela hasta el último bordado. Definitivamente el mejor atelier de Huánuco."</p>
+          <footer>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80&fit=crop&face" alt="María Rodríguez" />
+            <div>
+              <cite>María Rodríguez</cite>
+              <span>Novia · Junio 2024</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p>"Mandé a restaurar el vestido de quinceañera de mi hija que tenía 25 años guardado. No lo podía creer, quedó como nuevo. La maestría de Fiorella no tiene comparación."</p>
+          <footer>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80&fit=crop&face" alt="Carlos Mendoza" />
+            <div>
+              <cite>Carlos Mendoza</cite>
+              <span>Padre de familia · Agosto 2024</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p>"Los uniformes que confeccionó para mi empresa quedaron espectaculares. Los bordados con nuestro logo son perfectos y la calidad de la tela es superior. Muy profesional."</p>
+          <footer>
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80&fit=crop&face" alt="Lucía Torres" />
+            <div>
+              <cite>Lucía Torres</cite>
+              <span>Empresaria · Octubre 2024</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+
+      <div class="testimonials__dots" id="testimDots">
+        <button class="dot dot--active" onclick="goToTestimonial(0)"></button>
+        <button class="dot" onclick="goToTestimonial(1)"></button>
+        <button class="dot" onclick="goToTestimonial(2)"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-banner__bg">
+      <img src="https://images.unsplash.com/photo-1561864072-6a8e9c0db1e8?w=1400&q=80&fit=crop" alt="Atelier de lujo" />
+      <div class="cta-banner__overlay"></div>
+    </div>
+    <div class="container">
+      <div class="cta-banner__content">
+        <span class="section-eyebrow reveal" style="color:#C9A96E;">¿Lista para comenzar?</span>
+        <h2 class="cta-banner__title reveal">Tu prenda perfecta<br /><em>te está esperando</em></h2>
+        <p class="reveal">Agenda una consulta gratuita y descubre cómo podemos materializar tu visión.</p>
+        <a href="#contacto" class="btn btn--gold reveal">Agendar cita gratuita</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info">
+          <span class="section-eyebrow reveal">Contáctanos</span>
+          <h2 class="section-title reveal">Hablemos de<br /><em>tu proyecto</em></h2>
+          <p class="reveal">Visítanos en nuestro taller o escríbenos. Con mucho gusto te atenderemos y resolveremos todas tus dudas.</p>
+
+          <div class="contact__details reveal">
+            <div class="contact__detail">
+              <span class="contact__detail-icon">📍</span>
+              <div>
+                <strong>Dirección</strong>
+                <p>Jr. Dos de Mayo 847, Huánuco, Perú</p>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <span class="contact__detail-icon">📞</span>
+              <div>
+                <strong>Teléfono / WhatsApp</strong>
+                <p><a href="tel:+51962000001">+51 962 000 001</a></p>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <span class="contact__detail-icon">📧</span>
+              <div>
+                <strong>Correo</strong>
+                <p><a href="mailto:hola@atelierfiorella.pe">hola@atelierfiorella.pe</a></p>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <span class="contact__detail-icon">🕐</span>
+              <div>
+                <strong>Horario de atención</strong>
+                <p>Lun–Vie: 9am – 7pm<br/>Sábado: 9am – 2pm</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__social reveal">
+            <a href="#" class="contact__social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="contact__social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="contact__social-link" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34v-7a8.16 8.16 0 004.77 1.52V6.38a4.85 4.85 0 01-1-.31z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap reveal">
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nombre">Nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana García" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico *</label>
+              <input type="email" id="email" name="email" placeholder="tu@correo.com" required />
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono / WhatsApp</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+51 9XX XXX XXX" />
+            </div>
+            <div class="form-group">
+              <label for="servicio">Servicio de interés</label>
+              <select id="servicio" name="servicio">
+                <option value="" disabled selected>Selecciona un servicio</option>
+                <option>Confección a medida</option>
+                <option>Bordados artesanales</option>
+                <option>Alteraciones y restauración</option>
+                <option>Diseño de moda exclusivo</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Cuéntanos de tu proyecto *</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Describe tu prenda ideal, ocasión, colores, fecha necesaria..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--gold btn--full">
+              <span>Enviar mensaje</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-success" id="formSuccess">
+              ✓ ¡Mensaje enviado! Te contactaremos pronto.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">AF</span>
+          <p class="footer__tagline">Tu historia, hecha tela.</p>
+          <p class="footer__desc">Alta costura artesanal en el corazón de Huánuco desde el año 2003.</p>
+        </div>
+
+        <div class="footer__links">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#servicios">Confección a medida</a></li>
+            <li><a href="#servicios">Bordados artesanales</a></li>
+            <li><a href="#servicios">Alteraciones</a></li>
+            <li><a href="#servicios">Diseño exclusivo</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h4>Contacto</h4>
+          <p>Jr. Dos de Mayo 847<br/>Huánuco, Perú</p>
+          <p><a href="tel:+51962000001">+51 962 000 001</a></p>
+          <p><a href="mailto:hola@atelierfiorella.pe">hola@atelierfiorella.pe</a></p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2024 Atelier Fiorella · Huánuco, Perú · Todos los derechos reservados</p>
+        <p class="footer__dev">Desarrollado por <a href="#" class="footer__dev-link">TuEmpresa Software</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/51962000001?text=Hola%20Atelier%20Fiorella%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20sus%20servicios."
+     class="whatsapp-btn" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Botón volver arriba -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
